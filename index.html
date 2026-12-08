@@ -3,122 +3,230 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>kernelized.ai | Funded AI compute, deployed in Canada</title>
-<meta name="description" content="Forward-deployed GPU engineers helping Canadian health and life sciences companies use the AI Compute Access Fund on Canadian-owned compute.">
+<title>kernelized.ai | AI and GPU compute consulting, Toronto</title>
+<meta name="description" content="Forward-deployed GPU engineers. We size, deploy and tune AI workloads so they run faster and cheaper, and help Canadian companies get up to 80% of compute funded.">
+<link rel="canonical" href="https://kernelized.ai/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kernelized.ai/">
+<meta property="og:title" content="kernelized.ai | AI and GPU compute consulting">
+<meta property="og:description" content="Forward-deployed GPU engineers who size, deploy and tune AI workloads. Based in Toronto.">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E1116">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23B4233A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"kernelized.ai","url":"https://kernelized.ai/","description":"AI and GPU compute consulting","areaServed":"CA","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"},"email":"conrad@kernelized.ai","telephone":"+1-647-335-0248"}
+</script>
 <style>
-body{margin:0;background:#F5F6F2}
-a{color:#0E1116}a:hover{color:#B4233A}
+:root{--ink:#0E1116;--paper:#F5F6F2;--red:#B4233A;--muted:#3A4048;--line:#D9DCD3;--panel:#1A1F27;--soft:#C9CED6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+a{color:var(--ink)}a:hover{color:var(--red)}
+h1,h2,h3{margin:0}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.mono{font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.display{font-family:'Space Grotesk',sans-serif;font-weight:700}
+h2{font-family:'Space Grotesk',sans-serif;font-size:40px;letter-spacing:-.01em}
+.section{padding:88px 0}
+.stack{display:flex;flex-direction:column}
+.lede{font-size:17px;line-height:1.55;color:var(--muted);max-width:680px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:16px 24px}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{color:#fff;background:#931c2f}
+.btn-dark{background:var(--ink);color:var(--paper);padding:12px 18px;font-size:15px}.btn-dark:hover{color:#fff}
+.btn-line{border:1.5px solid var(--ink);padding:14.5px 24px}
+.grid{display:grid;gap:24px}
+.banner{background:var(--ink);color:var(--soft);font-size:14px}
+.banner .wrap{padding-top:10px;padding-bottom:10px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center;text-align:center}
+.banner b{color:#fff}.banner a{color:#fff}
+header .wrap{padding-top:24px;padding-bottom:24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo span{display:inline-block;width:14px;height:14px;background:var(--red)}
+nav{display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px}
+nav a{text-decoration:none}
+.hero{padding:72px 0 64px;gap:28px}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(40px,6vw,76px);line-height:1.02;letter-spacing:-.02em;max-width:15ch}
+.hero p{font-size:20px;line-height:1.5;max-width:660px;color:var(--muted)}
+.cards{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:#fff;border:1px solid var(--line);padding:28px;gap:10px}
+.card h3{font-size:20px;font-weight:600}
+.card p{font-size:15.5px;line-height:1.55;color:var(--muted)}
+.card ul{margin:4px 0 0;padding-left:18px;font-size:15px;line-height:1.6;color:var(--muted)}
+.tag{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--red);letter-spacing:.06em;text-transform:uppercase}
+.steps{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.step{border-top:3px solid var(--ink);padding-top:20px;gap:10px}
+.step h3{font-size:21px;font-weight:600}
+.step p{font-size:16px;line-height:1.55;color:var(--muted)}
+.dark{background:var(--ink);color:var(--paper)}
+.pkgs{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.pkg{background:var(--panel);padding:28px;gap:14px}
+.pkg .when{font-family:'JetBrains Mono',monospace;font-size:13px;color:#AEB4BD}
+.pkg h3{font-size:22px;font-weight:600}
+.pkg .price{font-family:'Space Grotesk',sans-serif;font-size:34px;font-weight:700}
+.pkg p,.pkg li{font-size:15px;line-height:1.55;color:var(--soft)}
+.pkg ul{margin:0;padding-left:18px}
+.notes{display:flex;flex-wrap:wrap;gap:12px 32px;font-size:15px;color:var(--soft)}
+.notes b{color:#fff}
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .grid{padding:32px 0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px}
+.stat .n{font-family:'Space Grotesk',sans-serif;font-size:44px;font-weight:700}
+.stat .l{font-size:15px;color:var(--muted)}
+.split{display:flex;flex-wrap:wrap;gap:48px}
+.split>*{flex:1 1 400px}
+.checks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:17px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li::before{content:"✓";color:var(--red);font-weight:700}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Space Grotesk',sans-serif;color:var(--red);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;font-size:16px;line-height:1.6;color:var(--muted);max-width:760px}
+footer{background:var(--ink);color:var(--soft)}
+footer .top{padding:56px 32px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer .fine{padding:0 32px 32px;font-size:13px;color:#8A919B;line-height:1.6}
+footer a{color:var(--soft)}footer a:hover{color:#fff}
+@media (max-width:640px){.cards,.pkgs{grid-template-columns:1fr}.wrap{padding:0 20px}h2{font-size:32px}.section{padding:64px 0}nav{gap:16px}footer .top,footer .fine{padding-left:20px;padding-right:20px}}
 </style>
-<style>html{scroll-behavior:smooth}</style>
 </head>
 <body>
-<div style="font-family: Inter, system-ui, sans-serif; color: #0E1116; background: #F5F6F2; min-height: 100vh">
 
-<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
-<a href="#top" style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; text-decoration: none; display: flex; align-items: center; gap: 10px"><span style="display: inline-block; width: 14px; height: 14px; background: #B4233A"></span>kernelized.ai</a>
-<nav style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 15px">
-<a href="#how" style="text-decoration: none">How it works</a>
-<a href="#packages" style="text-decoration: none">Packages</a>
-<a href="#consulting" style="text-decoration: none">Consulting</a>
-<a href="#team" style="text-decoration: none">Team</a>
-<a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" style="text-decoration: none; background: #0E1116; color: #F5F6F2; padding: 12px 18px; font-weight: 600">Book a fit call</a>
+<div class="banner" data-hide-jan5><div class="wrap"><b>AI Compute Access Fund:</b> <span data-dec18="full applications are due Jan 4 for companies that filed a statement of interest.">statements of interest for the health and life sciences call are due Dec 17.</span> <a href="#funding">Check if you qualify</a></div></div>
+
+<header><div class="wrap">
+<a href="#top" class="logo"><span></span>kernelized.ai</a>
+<nav>
+<a href="#services">Services</a>
+<a href="#packages">Packages</a>
+<a href="#funding">Funding</a>
+<a href="#team">Team</a>
+<a href="#faq">FAQ</a>
+<a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" class="btn btn-dark">Book a call</a>
 </nav>
-</header>
+</div></header>
 
-<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-direction: column; gap: 28px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #B4233A" data-dec18="AI Compute Access Fund · Full applications due Jan 4" data-jan5="AI Compute Access Fund · Sovereign Canadian compute">AI Compute Access Fund · Health and life sciences call open</div>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 76px); line-height: 1.02; letter-spacing: -0.02em; max-width: 14ch">Funded AI compute, deployed in Canada.</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 640px; color: #3A4048">We're forward-deployed GPU engineers. We size your AI workloads, line up Canadian-owned compute the federal fund covers at up to 80%, and get your models running on it.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" style="text-decoration: none; background: #B4233A; color: #FFFFFF; padding: 16px 24px; font-weight: 600; font-size: 16px">Book a free 30-minute fit call</a>
-<a href="#packages" style="text-decoration: none; border: 1.5px solid #0E1116; padding: 15px 24px; font-weight: 600; font-size: 16px">See packages</a>
-</div>
-<p style="margin: 0; font-size: 15px; color: #3A4048">Not applying for the fund? <a href="#consulting" style="font-weight: 600">We also consult on AI compute for any company &rarr;</a></p>
-</section>
-
-<section style="border-top: 1px solid #D9DCD3; border-bottom: 1px solid #D9DCD3; background: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700">80%</div><div style="font-size: 15px; color: #3A4048">of eligible compute covered on a sovereign, Canadian-owned provider</div></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700">50%</div><div style="font-size: 15px; color: #3A4048">on the Canadian regions of foreign clouds, and 0% outside Canada</div></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700">$100K–$5M</div><div style="font-size: 15px; color: #3A4048">eligible compute per project</div></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; color: #B4233A" data-dec18="Jan 4" data-jan5="4–8 wks">Dec 17</div><div style="font-size: 15px; color: #3A4048" data-dec18="full applications due for companies that filed a statement of interest" data-jan5="from an approved project to models running on sovereign compute">statements of interest due, full applications Jan 4</div></div>
+<main>
+<section id="top" class="wrap stack hero">
+<div class="mono" style="color:var(--red)">AI and GPU compute consulting · Toronto</div>
+<h1>Your AI, on the right compute, at the right cost.</h1>
+<p>We're forward-deployed GPU engineers. We size your AI workloads, pick and set up the compute, get your models running fast and cheap, and help Canadian companies get up to 80% of that compute funded.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" class="btn btn-red">Book a free 30-minute call</a>
+<a href="#services" class="btn btn-line">What we do</a>
 </div>
 </section>
 
-<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">How it works</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
-<div style="border-top: 3px solid #0E1116; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B4233A">01</div><h3 style="margin: 0; font-size: 21px; font-weight: 600">Size the workload</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4048">Training, fine-tuning and inference, turned into a compute budget for the ISED template.</p></div>
-<div style="border-top: 3px solid #0E1116; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B4233A">02</div><h3 style="margin: 0; font-size: 21px; font-weight: 600">Lock in sovereign compute</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4048">Provider shortlist, quotes and the compute service agreement the fund requires.</p></div>
-<div style="border-top: 3px solid #0E1116; padding-top: 20px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B4233A">03</div><h3 style="margin: 0; font-size: 21px; font-weight: 600">Deploy and tune</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4048">We migrate your models, serve open-weight models in Canada and keep cost per run down.</p></div>
+<section id="services" class="section" style="border-top:1px solid var(--line)"><span id="consulting"></span>
+<div class="wrap stack" style="gap:40px">
+<div class="stack" style="gap:14px">
+<h2>What we do</h2>
+<p class="lede">Hands-on engineering, not slide decks. We work inside your team on the parts of AI that depend on hardware: what to run, where to run it, and how to make it fast and affordable.</p>
+</div>
+<div class="grid cards">
+<div class="card stack"><div class="tag">Plan</div><h3>Compute strategy and sizing</h3><p>Turn training, fine-tuning and inference plans into a GPU budget you can defend.</p><ul><li>GPU and provider selection</li><li>Cloud, reserved or on-prem cost models</li><li>Capacity plans for launch and growth</li></ul></div>
+<div class="card stack"><div class="tag">Optimize</div><h3>Inference cost and latency</h3><p>Cut cost per request without hurting quality.</p><ul><li>Serving stack setup and tuning</li><li>Quantization, batching and caching</li><li>Benchmarks on your real traffic</li></ul></div>
+<div class="card stack"><div class="tag">Build</div><h3>Training and fine-tuning infrastructure</h3><p>Get training jobs running reliably on rented or owned GPUs.</p><ul><li>Distributed training setup</li><li>Fine-tuning open-weight models</li><li>MLOps, monitoring and experiment tracking</li></ul></div>
+<div class="card stack"><div class="tag">Deploy</div><h3>Private and sovereign AI</h3><p>Run models where your data is allowed to live.</p><ul><li>Open-weight models served in Canada</li><li>Migration off foreign clouds or closed APIs</li><li>Data residency and access controls</li></ul></div>
+<div class="card stack"><div class="tag">Fund</div><h3>Compute funding applications</h3><p>We write the technical half of the application and line up the compute the program requires.</p><ul><li>AI Compute Access Fund budgets</li><li>Provider quotes and service agreements</li><li>Usage reporting after the award</li></ul></div>
+<div class="card stack" style="background:transparent;border-style:dashed"><div class="tag">Not sure?</div><h3>Start with a call</h3><p>Tell us what you're building and where it hurts. If we're not the right fit, we'll say so and point you somewhere better.</p><a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" style="font-weight:600;font-size:15px">Book 30 minutes →</a></div>
+</div>
 </div>
 </section>
 
-<section id="packages" style="background: #0E1116; color: #F5F6F2">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">Packages</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<div style="background: #1A1F27; padding: 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #AEB4BD">1–2 weeks</div><h3 style="margin: 0; font-size: 22px; font-weight: 600">Grant-ready compute plan</h3><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700">$7,500</div><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED6">Workload sizing, sovereign provider quotes, compute agreement in progress, budget and the technical section of your application. Credited toward Package 2.</p></div>
-<div style="background: #1A1F27; padding: 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #AEB4BD">4–8 weeks</div><h3 style="margin: 0; font-size: 22px; font-weight: 600">Migration and deployment sprint</h3><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700">From $30,000</div><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED6">Training and inference moved to the sovereign provider, open-weight serving, MLOps, monitoring and data residency controls.</p></div>
-<div style="background: #1A1F27; padding: 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #AEB4BD">Ongoing</div><h3 style="margin: 0; font-size: 22px; font-weight: 600">Embedded FDE retainer</h3><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700">$6,000/mo</div><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C9CED6">About 4 engineer-days a month for tuning, new model rollouts and grant usage reporting. 3-month minimum.</p></div>
+<section id="how" class="section" style="border-top:1px solid var(--line);background:#fff">
+<div class="wrap stack" style="gap:40px">
+<h2>How we work</h2>
+<div class="grid steps">
+<div class="step stack"><div class="mono" style="color:var(--red)">01</div><h3>Fit call</h3><p>30 minutes, free. We learn your workload, goals and constraints, and tell you honestly whether we can help.</p></div>
+<div class="step stack"><div class="mono" style="color:var(--red)">02</div><h3>Assessment</h3><p>A fixed-fee, 1 to 2 week look at your workload that ends in a written plan with numbers.</p></div>
+<div class="step stack"><div class="mono" style="color:var(--red)">03</div><h3>Build</h3><p>We do the migration, deployment or tuning with your engineers, and hand over everything we build.</p></div>
+<div class="step stack"><div class="mono" style="color:var(--red)">04</div><h3>Stay embedded</h3><p>Optional monthly support for new models, cost reviews and scaling.</p></div>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; font-size: 15px; color: #C9CED6"><span><b style="color: #FFFFFF">Founding clients:</b> 25% off for our first two, for a testimonial.</span><span><b style="color: #FFFFFF">Flat fees only.</b> No success fees, as the fund requires.</span></div>
 </div>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">Do you qualify?</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3A4048" data-jan5="A quick check against the fund's criteria so far. Terms can change between calls, so we'll confirm on the call.">A quick check for the current health and life sciences call. We'll confirm on the call.</p>
+<section id="packages" class="dark">
+<div class="wrap section stack" style="gap:40px">
+<div class="stack" style="gap:14px">
+<h2>Packages</h2>
+<p class="lede" style="color:var(--soft)">Flat fees, scoped on a free call. Start with whichever fixed-scope project fits. No grant required.</p>
 </div>
-<ul style="flex: 1 1 480px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 17px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="color: #B4233A; font-weight: 700">✓</span>Canadian corporation with fewer than 500 FTEs</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="color: #B4233A; font-weight: 700">✓</span>Canada-based R&amp;D team, project work done in Canada</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="color: #B4233A; font-weight: 700">✓</span>Revenue-generating, or raised at least a Series A</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="color: #B4233A; font-weight: 700">✓</span>A health or life sciences AI project heading to market</li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="color: #B4233A; font-weight: 700">✓</span>$100K to $5M of planned cloud AI compute</li>
+<div class="grid pkgs">
+<div class="pkg stack"><div class="when">1–2 weeks</div><h3>Compute assessment</h3><div class="price">$7,500</div><ul><li>Workload sizing and GPU budget</li><li>Buy, rent or reserve, compared on real quotes</li><li>Cost and performance plan</li><li>For fund applicants: the budget and technical section of your application</li></ul><p>Credited toward a sprint.</p></div>
+<div class="pkg stack"><div class="when">2 weeks</div><h3>Inference cost audit</h3><!-- GUESS: price and timeline --><div class="price">From $8,000</div><ul><li>Profile of your serving stack and spend</li><li>Batching, quantization, caching and GPU right-sizing</li><li>Which paid-API traffic can move to open-weight models</li><li>A ranked list of savings with estimates</li></ul></div>
+<div class="pkg stack"><div class="when">3–6 weeks</div><h3>Model selection and fine-tuning</h3><!-- GUESS: price and timeline --><div class="price">From $20,000</div><ul><li>Frontier APIs vs open-weight models, benchmarked on your data</li><li>Fine-tuning the winner</li><li>Deployment at your quality bar and lowest cost</li></ul></div>
+<div class="pkg stack"><div class="when">4–8 weeks</div><h3>Deployment sprint</h3><div class="price">From $30,000</div><ul><li>Training or inference moved to the chosen compute</li><li>Open-weight model serving and tuning</li><li>MLOps, monitoring and data residency controls</li><li>Full handover and documentation</li></ul></div>
+<div class="pkg stack"><div class="when">Ongoing</div><h3>Embedded engineer</h3><div class="price">$6,000/mo</div><ul><li>About 4 engineer-days a month</li><li>Tuning, cost reviews and new model rollouts</li><li>Funding usage reporting</li></ul><p>3-month minimum.</p></div>
+</div>
+<div class="notes"><span><b>Founding clients:</b> 25% off for our first two, in exchange for a testimonial.</span><span><b>No success fees.</b> Ever, including on funding applications.</span></div>
+</div>
+</section>
+
+<section id="funding">
+<div class="wrap section stack" style="gap:28px;padding-bottom:40px">
+<div class="mono" style="color:var(--red)" data-dec18="AI Compute Access Fund · Full applications due Jan 4" data-jan5="AI Compute Access Fund · Sovereign Canadian compute">AI Compute Access Fund · Health and life sciences call open</div>
+<h2>Get up to 80% of your compute funded</h2>
+<p class="lede">Canada's AI Compute Access Fund pays for a share of cloud AI compute. The share depends on where it runs, so the choice of provider matters as much as the application.</p>
+</div>
+<div class="stats"><div class="wrap grid">
+<div class="stat stack" style="gap:6px"><div class="n">80%</div><div class="l">of eligible compute covered on a sovereign, Canadian-owned provider</div></div>
+<div class="stat stack" style="gap:6px"><div class="n">50%</div><div class="l">on the Canadian regions of foreign clouds, and 0% outside Canada</div></div>
+<div class="stat stack" style="gap:6px"><div class="n">$100K–$5M</div><div class="l">eligible compute per project</div></div>
+<div class="stat stack" style="gap:6px"><div class="n" style="color:var(--red)" data-dec18="Jan 4" data-jan5="4–8 wks">Dec 17</div><div class="l" data-dec18="full applications due for companies that filed a statement of interest" data-jan5="from an approved project to models running on sovereign compute">statements of interest due, full applications Jan 4</div></div>
+</div></div>
+<div class="wrap section split">
+<div class="stack" style="gap:16px">
+<h3 class="display" style="font-size:30px">Do you qualify?</h3>
+<p class="lede"><span data-jan5="A quick check against the fund's criteria so far. Terms can change between calls, so we'll confirm on the call.">A quick check for the current health and life sciences call. We'll confirm on the call.</span> Program terms are set by <a href="https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund" target="_blank" rel="noopener">ISED</a>.</p>
+</div>
+<ul class="checks">
+<li>Canadian corporation with fewer than 500 FTEs</li>
+<li>Canada-based R&amp;D team, project work done in Canada</li>
+<li>Revenue-generating, or raised at least a Series A</li>
+<li>A health or life sciences AI project heading to market</li>
+<li>$100K to $5M of planned cloud AI compute</li>
 </ul>
-</section>
-
-<section id="consulting" style="border-top: 1px solid #D9DCD3; background: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 16px; max-width: 720px">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #B4233A">No grant required</div>
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">AI and compute consulting, for any company</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3A4048">Outside health and life sciences, or not applying for the fund? The same GPU engineers will help you spend less on AI compute and get more out of it, in Canada or anywhere else.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
-<div style="background: #F5F6F2; border: 1px solid #D9DCD3; padding: 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B4233A">Inference</div><h3 style="margin: 0; font-size: 22px; font-weight: 600">Cut your inference bill</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4048">We profile your serving stack and cut cost per token with batching, quantization, caching, right-sized GPUs and moving suitable traffic from paid APIs to open-weight models.</p><!-- GUESS: price and timeline --><div style="font-size: 15px; font-weight: 600; margin-top: auto">2-week audit · from $8,000</div></div>
-<div style="background: #F5F6F2; border: 1px solid #D9DCD3; padding: 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B4233A">Infrastructure</div><h3 style="margin: 0; font-size: 22px; font-weight: 600">Size your GPU cluster</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4048">Buy, rent or reserve? We turn your training and inference plans into a GPU count, interconnect and storage spec, then compare clouds, neoclouds and on-prem on real quotes.</p><!-- GUESS: price and timeline --><div style="font-size: 15px; font-weight: 600; margin-top: auto">1–2 weeks · from $7,500</div></div>
-<div style="background: #F5F6F2; border: 1px solid #D9DCD3; padding: 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B4233A">Models</div><h3 style="margin: 0; font-size: 22px; font-weight: 600">Pick and fine-tune the right model</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4048">We benchmark frontier APIs against open-weight models on your own data, then fine-tune and deploy the one that hits your quality bar at the lowest cost.</p><!-- GUESS: price and timeline --><div style="font-size: 15px; font-weight: 600; margin-top: auto">3–6 weeks · from $20,000</div></div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; font-size: 15px; color: #3A4048"><span><b style="color: #0E1116">Flat fees, scoped on a free call.</b> Ongoing help is available on the same retainer as above.</span><a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" style="text-decoration: none; background: #0E1116; color: #F5F6F2; padding: 12px 18px; font-weight: 600">Talk to an engineer</a></div>
 </div>
 </section>
 
-<section id="team" style="border-top: 1px solid #D9DCD3">
-<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 32px">
-<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; letter-spacing: -0.01em">Team</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-<div style="background: #FFFFFF; border: 1px solid #D9DCD3; padding: 28px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Conrad Fernandez</h3><div style="font-size: 15px; color: #3A4048">Co-founder · GPU and AI systems engineer</div><a href="mailto:conrad@kernelized.ai" style="font-size: 15px">conrad@kernelized.ai</a></div>
-<div style="background: #FFFFFF; border: 1px solid #D9DCD3; padding: 28px; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 21px; font-weight: 600">Vivek Chokkalingam</h3><div style="font-size: 15px; color: #3A4048">Co-founder · GPU and AI systems engineer</div><a href="mailto:vivek@kernelized.ai" style="font-size: 15px">vivek@kernelized.ai</a></div>
+<section id="team" style="border-top:1px solid var(--line)">
+<div class="wrap section stack" style="gap:32px">
+<h2>Team</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+<div class="card stack" style="gap:8px"><h3>Conrad Fernandez</h3><div style="font-size:15px;color:var(--muted)">Co-founder · GPU and AI systems engineer</div><a href="mailto:conrad@kernelized.ai" style="font-size:15px">conrad@kernelized.ai</a></div>
+<div class="card stack" style="gap:8px"><h3>Vivek Chokkalingam</h3><div style="font-size:15px;color:var(--muted)">Co-founder · GPU and AI systems engineer</div><a href="mailto:vivek@kernelized.ai" style="font-size:15px">vivek@kernelized.ai</a></div>
 </div>
-<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4048; max-width: 720px">We test next-generation GPUs for a living, and now help companies run AI faster and cheaper, including on compute that stays in Canada.</p>
+<p class="lede" style="font-size:16px;max-width:720px">We test next-generation GPUs for a living. We know where performance and cost come from below the framework level, and we bring that to teams building with AI.</p>
 </div>
 </section>
 
-<footer style="background: #0E1116; color: #C9CED6">
-<div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 700; color: #FFFFFF" data-dec18="Filed your statement of interest?" data-jan5="Applied, approved, or aiming for the next call?">Ready before Dec 17?</div><div style="font-size: 15px">Toronto · conrad@kernelized.ai · 647-335-0248</div></div>
-<a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" style="text-decoration: none; background: #B4233A; color: #FFFFFF; padding: 16px 24px; font-weight: 600">Book a fit call</a>
+<section id="faq" style="border-top:1px solid var(--line);background:#fff">
+<div class="wrap section stack" style="gap:32px">
+<h2>FAQ</h2>
+<div>
+<details><summary>Do we have to be in health or life sciences?</summary><p>No. That's only the current funding call. We take on AI and GPU compute work for any company, and we'll tell you about funding you might qualify for along the way.</p></details>
+<details><summary>Do you only work with Canadian companies?</summary><p>We're based in Toronto and the funding work is Canada-only, but the engineering work isn't. We work remotely with teams elsewhere in North America.</p></details>
+<details><summary>Which clouds and GPUs do you work with?</summary><p>We're vendor-neutral and not paid by any GPU maker or cloud. We recommend whatever fits your workload and budget, including Canadian-owned providers, the big clouds and on-prem hardware.</p></details>
+<details><summary>What if our funding application isn't approved?</summary><p>The assessment still gives you a sized, quoted compute plan you can act on, and the fee is credited toward a deployment sprint either way. We never charge success fees.</p></details>
+<details><summary>Do we own what you build?</summary><p>Yes. Code, configs and documentation are yours, and we hand everything over at the end of each engagement.</p></details>
+<details><summary>What happens on the fit call?</summary><p>You tell us what you're building, what it runs on today and what's not working. We ask questions, give you our honest read, and if it makes sense, send a scoped proposal within two business days.</p></details>
 </div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 32px 32px; font-size: 13px; color: #8A919B">kernelized.ai is independent and not affiliated with any GPU vendor or government program. Program terms per ISED; confirm before applying.</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap top">
+<div class="stack" style="gap:8px"><div class="display" style="font-size:26px;color:#fff">Let's look at your workload.</div><div style="font-size:15px">Toronto · <a href="mailto:conrad@kernelized.ai?subject=AI%20compute%20project">conrad@kernelized.ai</a> · <a href="tel:+16473350248">647-335-0248</a></div></div>
+<a href="https://cal.com/conrad-fernandez-2yxmhs/30min" target="_blank" rel="noopener" class="btn btn-red">Book a call</a>
+</div>
+<div class="wrap fine">© 2026 kernelized.ai. Independent and not affiliated with any GPU vendor, cloud provider or government program. Funding terms per <a href="https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund" target="_blank" rel="noopener">ISED</a>; confirm before applying.</div>
 </footer>
 
-</div>
 <script>
 // Swap deadline copy by Toronto date. Remove once the post-deadline copy is hardcoded.
 (function () {
@@ -128,6 +236,7 @@ a{color:#0E1116}a:hover{color:#B4233A}
   document.querySelectorAll('[data-' + phase + ']').forEach(function (el) {
     el.textContent = el.getAttribute('data-' + phase);
   });
+  if (phase === 'jan5') document.querySelectorAll('[data-hide-jan5]').forEach(function (el) { el.hidden = true; });
 })();
 </script>
 </body>
