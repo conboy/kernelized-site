@@ -12,7 +12,7 @@ Static marketing site for kernelized.ai, an AI and GPU compute consulting firm i
 
 ## Deploy
 
-Any static host works. Point the host at the repository root and the `kernelized.ai` domain at the host.
+Deployed through Vercel's GitHub integration: pull requests get preview deploys, and merging to `main` publishes to production.
 
 ## Things to update by hand
 
